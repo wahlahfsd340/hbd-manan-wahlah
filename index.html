@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Happy Birthday Manan Wahlah ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="loader">
+    <div class="ring"></div>
+    <p>Preparing Manan's surprise…</p>
+  </div>
+  <canvas id="bg"></canvas><canvas id="fx"></canvas>
+  <div id="glow"></div>
+  <button id="mute" aria-label="Toggle music">🔇</button>
+
+  <section id="hero">
+    <h2 class="gold sm">🎉 HAPPY BIRTHDAY 🎉</h2>
+    <h1 class="gold xl">MANAN WAHLAH ❤️</h1>
+    <button class="btn" id="open">🎁 Open Your Birthday Surprise</button>
+    <p class="hint">Tap the hearts, tap anywhere for fireworks</p>
+  </section>
+
+  <section id="cake">
+    <div class="glass">
+      <h3>Make a wish, Manan</h3>
+      <button class="btn" id="blow">🕯️ Blow the Candles</button>
+    </div>
+  </section>
+
+  <section id="photo">
+    <div class="stage">
+      <div class="rays"></div>
+      <div class="tilt">
+        <div class="frame"><img src="photo.jpg" alt="Manan Wahlah"></div>
+      </div>
+      <span class="fh" style="--x:-8%;--y:10%">❤️</span><span class="fh" style="--x:98%;--y:25%;--d:1s">💖</span>
+      <span class="fh" style="--x:-4%;--y:75%;--d:2s">💛</span><span class="fh"
+        style="--x:96%;--y:85%;--d:.5s">❤️</span>
+    </div>
+    <h3 class="gold cap">Our birthday star ✨</h3>
+  </section>
+
+  <section id="wishes">
+    <p class="wish">Today is all about YOU! ❤️</p>
+    <p class="wish">May your life always be filled with happiness, success, love and endless blessings.</p>
+    <p class="wish">Keep smiling, keep shining and keep achieving your dreams!</p>
+    <p class="wish gold">Happy Birthday, Manan Wahlah! 🎂</p>
+  </section>
+
+  <section id="gift">
+    <div class="glass">
+      <h3>One last surprise</h3>
+      <div class="gift" id="giftbox" role="button" tabindex="0" aria-label="Open gift">
+        <div class="lid"></div>
+        <div class="box"></div>
+        <div class="inside">🎁✨</div>
+      </div>
+      <p id="giftmsg">Tap the gift</p>
+    </div>
+  </section>
+
+  <section id="final">
+    <h2 class="gold xl">HAPPY BIRTHDAY<br>MANAN WAHLAH ❤️</h2>
+    <p class="end">Wishing you a year full of joy, success and every dream coming true.</p>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
